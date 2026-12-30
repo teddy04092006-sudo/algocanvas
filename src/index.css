@@ -1,0 +1,6 @@
+@import "tailwindcss";
+html,body,#root{height:100%}
+body{background:#0d1117;color:#e6edf3;font-family:ui-sans-serif,system-ui,sans-serif}
+button,select{@apply rounded-md border border-[#30363d] bg-[#161b22] px-3 py-1 text-sm cursor-pointer hover:border-cyan-400 disabled:opacity-40 disabled:cursor-default}
+button.on{@apply border-cyan-400 text-cyan-300}
+canvas{display:block;touch-action:none}
